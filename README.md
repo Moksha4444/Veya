@@ -16,6 +16,19 @@ Explore the interactive prototype in your browser:
 
 No installation or login is required.
 
+## Product walkthrough
+
+The screenshots below show the core experience from the supplied prototype captures:
+
+| Step | Screen | What it demonstrates |
+|---|---|---|
+| 1 | Welcome | Veya's independent-check promise, read-only positioning, and clear prototype disclaimer. |
+| 2 | Recommendation check | A review of requirements, alternatives, extra charges, and seller incentives before presenting a summary. |
+| 3 | Compare options | The agent's pick versus an alternative, with five-year ownership cost and the potential savings made visible. |
+| 4 | Approval summary | A human-controlled decision, with the selected item, price, and reason for the material-mismatch flag. |
+
+[**Open the interactive prototype →**](https://veya-pearl-ten.vercel.app/)
+
 ## The problem
 
 An AI agent may know a person very well without necessarily being financially loyal to them. If an agent's recommendations are influenced by commissions, sponsored placements, or other commercial incentives, a user may not see what was omitted or why one option was preferred. Delegation also removes the natural moment when a person would normally inspect a cart and its trade-offs.
