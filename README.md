@@ -2,9 +2,19 @@
 
 **An independent second opinion on what your AI agent buys.**
 
-Veya is a product concept and interactive prototype for a consent-first, read-only oversight layer around personal AI shopping agents. Before a delegated purchase is completed, Veya checks whether the agent's choice aligns with the user's requirements, total cost preferences, and disclosed commercial incentives. The person remains in control: Veya presents evidence and alternatives, but never buys, edits a cart, or blocks a purchase.
+[**🚀 Try the live Veya demo →**](https://veya-pearl-ten.vercel.app/)
+
+Veya is a consent-first, read-only oversight layer for personal AI shopping agents. Before a delegated purchase is completed, Veya checks whether the agent's choice aligns with the user's requirements, total-cost preferences, and disclosed commercial incentives. The person remains in control: Veya presents evidence and alternatives, but never buys, edits a cart, or blocks a purchase.
 
 > **Prototype status:** This repository contains a self-contained HTML demonstration. Product data, prices, energy estimates, and commission records are illustrative. No live AI-agent, retailer, or disclosure-registry integration is active.
+
+## Live demo
+
+Explore the interactive prototype in your browser:
+
+**[https://veya-pearl-ten.vercel.app/](https://veya-pearl-ten.vercel.app/)**
+
+No installation or login is required.
 
 ## The problem
 
